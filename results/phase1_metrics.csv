@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,FPR,Latency_ms
+Decision Tree (Baseline),94.86,96.01,95.71,95.86,94.59,6.53,2.218
+Random Forest (Baseline),96.31,98.44,95.58,96.99,98.81,2.49,57.74
+Char-BiLSTM-Attention (Ours),99.65,99.81,99.62,99.72,99.93,0.31,11.075

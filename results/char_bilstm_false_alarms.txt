@@ -1,0 +1,3 @@
+POST /tienda1/publico/entrar.jsp HTTP/1.1 | BODY: errorMsg=Credenciales incorrectas
+POST /tienda1/miembros/editar.jsp HTTP/1.1 | BODY: modo=registro&login=pisani&password=dA-1M1N&nombre=Teodosia&apellidos=Laparra Pinazo&email=sylvie@laspruebascongaseosa.pk&dni=48263928S&direccion=Rio Ter, 86, 5?G&ciudad=Hoya-Gonzalo&cp=15256&provincia=Valladolid&ntc=3039142559878503&B1=Registrar
+GET /tienda1/global/estilos.css HTTP/1.1
