@@ -1,5 +1,32 @@
-﻿.ipynb_checkpoints/
+# Python / Jupyter
+.ipynb_checkpoints/
 __pycache__/
 *.py[cod]
+venv/
+.venv/
+
+# OS files
 .DS_Store
 Thumbs.db
+
+# Secrets & local runtime files (Phase 3)
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Model weights & fine-tuned Transformer folders (keep in Google Drive)
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.safetensors
+*.bin
+models/distilbert_*/
+
+# Raw & processed datasets (keep in Google Drive; results/*.csv stays tracked)
+data/*
+!data/.gitkeep
+!data/README.md
