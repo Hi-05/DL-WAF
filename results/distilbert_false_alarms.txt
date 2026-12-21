@@ -1,0 +1,3 @@
+POST /tienda1/publico/entrar.jsp HTTP/1.1 | BODY: errorMsg=Credenciales incorrectas
+GET /tienda1/publico/registro.jsp?modo=registro&login=boisvert&password=ma27ta&nombre=Paladio&apellidos=D'Amico Urrea&email=mcnear.trotta@lettere.ve&dni=11295198J&direccion=Robert Graves, 101 &ciudad=Casillas de Flores&cp=50300&provincia=Madrid&ntc=1889610781907232&B1=Registrar HTTP/1.1
+GET /tienda1/global/estilos.css HTTP/1.1

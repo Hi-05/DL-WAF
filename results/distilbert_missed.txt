@@ -1,0 +1,39 @@
+POST /tienda1/publico/registro.jsp HTTP/1.1 | BODY: modo=registro&login=charlesb&password=m96fan19&nombre=Durante&apellidos=Campusano Caldero&email=gheorghiu-battaglia@sanchezgordo.bt&dni=44335499D&direccion=C/ Padre Luis Maria Arteche 0 5B&ciudad=Palma de Mallorca&cp=37716&provincia=Cantabria &ntc=6556979183874771&B1=Registrar
+GET /tienda1/publico/autenticar.jsp?modo=entrar&login=kuntova&pwd=TROvA&remember=on &B1=Entrar HTTP/1.1
+POST /tienda1/publico/registro.jsp HTTP/1.1 | BODY: modo=registro&login=calley&password=posTIfijO&nombre=Naiara&apellidos=Baldo Urra&email=wildhagen_cavender@hotelestopsecret.kp&dni=91334515C&direccion=Calle En Corts 130, 2?A&ciudad=Jaul�n&cp=04280&provincia=�vila&ntc=014456114990265&B1=Registrar
+GET /tienda1/publico/autenticar.jsp?modo=entrar&login= shinji&pwd=4I8f0&remember=on&B1=Entrar HTTP/1.1
+POST /tienda1/miembros/editar.jsp HTTP/1.1 | BODY: modo=registro&login=tsolas &password=c3763ativa.m4n3e&nombre=Frida&apellidos=Llagostera Llaveria&email=cockneys@drae2.tl&dni=11939364H&direccion=Calle Alava 17 12?C&ciudad=Sada&cp=25139&provincia=Zaragoza&ntc=3664449984112984&B1=Registrar
+GET /tienda1/publico/registro.jsp?modo=registro&login=arcouet&password=man17lme73e&nombre=Landelina&apellidos=Gaytan _Bayano&email=grimaud@vi�avilano.bu&dni=17030732Z&direccion=Calle Santa Maria, 38, 9A&ciudad=Santa Gadea del Cid&cp=08560&provincia=Palencia&ntc=5358171636012894&B1=Registrar HTTP/1.1
+GET /tienda1/publico/registro.jsp?modo=registro&login=vester1&password=exudar&nombre=Ignacia&apellidos=Mimendi Calvaroso&email=emperio@chinavende.gt&dni=79531407Y&direccion=O'donnell 9 &ciudad=Cabana de Berganti�os&cp=21110&provincia=Barcelona&ntc=290553531661419&B1=Registrar HTTP/1.1
+POST /tienda1/publico/autenticar.jsp HTTP/1.1 | BODY: modo=entrar&login=cady &pwd=ti�osa&remember=off&B1=Entrar
+POST /tienda1/publico/registro.jsp HTTP/1.1 | BODY: modo=registro&login=belrango&password=guapote&nombre=Alexia&apellidos=Serracana Abt&email=vertes@gesmahernan.mq&dni=06928607BH&direccion=Calle Jamaica 189 4?H&ciudad=Belmonte de Miranda&cp=46417&provincia=Ja�n&ntc=9385688686005345&B1=Registrar
+GET /tienda1/publico/pagar.jsp?modo=insertar&precio=6195 &B1=Confirmar HTTP/1.1
+GET /tienda1/publico/pagar.jsp?modo=insertar &precio=7651&B1=Confirmar HTTP/1.1
+GET /tienda1/publico/pagar.jsp?modo=insertar&precio=6851&B1=Confirmar HTTP/1.1
+GET /tienda1/publico/registro.jsp?modo=registro&login=kundert&password=monesca&nombre=Ante&apellidos=Altirriba Pava&email=lowry-carmine@filtraciondehumos.nc&dni=70212042B&direccion=C/ Mercurio 165 4E&ciudad=San Mart�n de la Virgen de Moncayo&cp=03773&provincia=Navarra&ntc=410473345935403&B1=Registrar HTTP/1.1
+POST /tienda1/miembros/editar.jsp HTTP/1.1 | BODY: modo=registro&login=betty-an5&password=mo9qu0aDO&nombre=Petunia&apellidos=Ivern&email=veazie-bolin@tiaherminia.tj&dni=32245892F&direccion=Calle Luis Piernas 86 11-E&ciudad=Gerindote&cp=46443&provincia=Almer�a&ntc=8173244424971818&B1=Registrar
+POST /tienda1/publico/anadir.jsp HTTP/1.1 | BODY: id=1 &nombre=Queso Manchego&precio=39&cantidad=58&B1=A�adir al carrito
+GET /tienda1/publico/registro.jsp?modo=registro&login=tudor&password=28a2quizo&nombre=Camilo&apellidos=Eremian De la Sota&email=lauterbach@nanogenerador.ic&dni=24061408G&direccion=Call e El Rincon 69 &ciudad=Ciudad Real&cp=08553&provincia=Badajoz&ntc=5945196331395771&B1=Registrar HTTP/1.1
+POST /tienda1/publico/autenticar.jsp HTTP/1.1 | BODY: modo=entrar &login=sundar&pwd=rEsPEtOSA&remember=on&B1=Entrar
+GET /tienda1/publico/anadir.jsp?id=1 &nombre=Queso Manchego&precio=39&cantidad=15&B1=A�adir al carrito HTTP/1.1
+GET /tienda1/publico/pagar.jsp?modo=insertar &precio=1266&B1=Confirmar HTTP/1.1
+POST /tienda1/miembros/editar.jsp HTTP/1.1 | BODY: modo=registro&login=lennard2&password=segundar&nombre=Armelio&apellidos=Gochez&email=shankley@discon.sz&dni=25054750E&direccion=C/ Fuente Del Rey, S/N, &ciudad=Gavilanes&cp=36110&provincia=Salamanca&ntc=679646557157740&B1=Registrar
+GET /tienda1/publico/autenticar.jsp?modo=entrar&login=ruoh-chy&pwd=48a4ta4i�5&remember=off&B1=Entrar HTTP/1.1
+POST /tienda1/publico/anadir.jsp HTTP/1.1 | BODY: id=1&nombre=Jam�n Ib�rico &precio=85&cantidad=21&B1=A�adir al carrito
+POST /tienda1/publico/registro.jsp HTTP/1.1 | BODY: modo=registro&login=van_bent&password=t13si2ura&nombre=VahidReza&apellidos=Gilabert&email=dressler@sanchezquesada.my&dni=91520697V&direccion=C/ Gandia 89, 5?D&ciudad=P�veda de Soria, La&cp=50521&provincia=Ourense&ntc=243252281713196&B1=Registrar
+POST /tienda1/miembros/editar.jsp HTTP/1.1 | BODY: modo=registro&login=marjan&password=ce16esi4a9&nombre=Rene�&apellidos=Pi�ol Monguzzi&email=clapham.gravey@juguetespersonales.ye&dni=79234827B&direccion=Merce, 182 &ciudad=Villagarc�a de Campos&cp=34305&provincia=Alicante&ntc=780906401924818&B1=Registrar
+GET /tienda1/publico/pagar.jsp?modo=insertar&precio=1594 &B1=Pasar por caja HTTP/1.1
+POST /tienda1/publico/anadir.jsp HTTP/1.1 | BODY: id=1&nombre=Jam�n Ib�rico&precio=85 &cantidad=80&B1=A�adir al carrito
+POST /tienda1/publico/autenticar.jsp HTTP/1.1 | BODY: modo=entrar&login=kuntova&pwd=TROvA&remember=on &B1=Entrar
+POST /tienda1/miembros/editar.jsp HTTP/1.1 | BODY: modo=registro&login=jenni&password=ps i8ol�gico&nombre=Daisi&apellidos=Saavedra Aldeta&email=erbd.matache@elsentidodelavida.vg&dni=53897959N&direccion=Travesa De Teo 155 &ciudad=Villan�a&cp=50213&provincia=Castell�n&ntc=177592453128726&B1=Registrar
+GET /tienda1/publico/registro.jsp?modo=registro&login=belrango&password=guapote&nombre=Alexia&apellidos=Serracana Abt&email=vertes@gesmahernan.mq&dni=06928607BH&direccion=Calle Jamaica 189 4?H&ciudad=Belmonte de Miranda&cp=46417&provincia=Ja�n&ntc=9385688686005345&B1=Registrar HTTP/1.1
+GET /tienda1/miembros/editar.jsp?modo=registro&login=lynnette&password=do&nombre=Huen�&apellidos=Busquet Ojelja&email=villafane@digitalcorp.cx&dni=05917539F&direccion=C/ Herradura, S/N, 8H&ciudad=Errigoiti&cp=16193&provincia=Huesca&ntc=9511633114834484&B1=Registrar HTTP/1.1
+GET /tienda1/publico/pagar.jsp?modo=insertar&precio=9111 &B1=Confirmar HTTP/1.1
+POST /tienda1/publico/anadir.jsp HTTP/1.1 | BODY: id=3&nombre=Jam�n Ib�rico&precio=100 &cantidad=63&B1=A�adir al carrito
+GET /tienda1/miembros/editar.jsp?modo=registro&login=marjan&password=ce16esi4a9&nombre=Rene�&apellidos=Pi�ol Monguzzi&email=clapham.gravey@juguetespersonales.ye&dni=79234827B&direccion=Merce, 182 &ciudad=Villagarc�a de Campos&cp=34305&provincia=Alicante&ntc=780906401924818&B1=Registrar HTTP/1.1
+GET /tienda1/publico/registro.jsp?modo=registro&login=poliwoda&password=enigmatista&nombre=Tarciano&apellidos=Cam� Tordera&email=nardo@codwatw.lk&dni=08762650H&direccion=Federico Landrove Moi�o 105 3-G&ciudad=Burlada/B.urlata&cp=19360&provincia=Alicante&ntc=7171983347621063&B1=Registrar HTTP/1.1
+GET /tienda1/publico/autenticar.jsp?modo=entrar&login=nean d'er&pwd=ventr�n&remember=on&B1=Entrar HTTP/1.1
+GET /tienda1/miembros/editar.jsp?modo=registro&login=cluett&password=43la5a&nombre=Sandro&apellidos=Maulen&email=orschel@zoorapia.ly&dni=19848007L&direccion=C/ Agrupacion Este, 68 5?E&ciudad=Gernika-Lumo&cp=42141&provincia=Granada&ntc=420283335854540&B1=Registrar HTTP/1.1
+GET /tienda1/publico/autenticar.jsp?modo=entrar&login=vanda&pwd=5esl4chu6002ra&remember=off &B1=Entrar HTTP/1.1
+POST /tienda1/publico/registro.jsp HTTP/1.1 | BODY: modo=registro&login=polk&password=d8fide10i3&nombre=Norcelo&apellidos=Payseo El_gueta&email=cummings@muebetuweb.lr&dni=85128607H&direccion=Calle Floridablanca, 114, 7B&ciudad=Linares de Riofr�o&cp=07127&provincia=Zaragoza&ntc=3967507613982177&B1=Registrar
+POST /tienda1/miembros/editar.jsp HTTP/1.1 | BODY: modo=registro&login=christel&password=?t3a01bl1&nombre=Nador&apellidos=Paredes&email=cancellieri@enla.fr&dni=39547146A&direccion=Descanso, 105 &ciudad=Sant Ferriol&cp=09680&provincia=Alicante&ntc=3806763384332425&B1=Registrar
